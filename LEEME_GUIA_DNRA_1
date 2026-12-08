@@ -1,0 +1,26 @@
+# VICTORY - Hydra RX 5600M BETA (AMD RYZEN / 6VRAM)
+ 
+> ⚠️ **AVISO: ESTE PROYECTO SE ENCUENTRA EN FASE BETA** ⚠️
+> Está en desarrollo continuo y puede contener errores. Está optimizado para la arquitectura AMD Ryzen y tarjetas gráficas con 6GB de VRAM (específicamente RX 5600M).
+
+Este proyecto fue desarrollado por un programador aficionado apasionado por el hardware, con el apoyo y la potencia de las Inteligencias Artificiales, principalmente **Codex** y **ChatGPT Plus**.
+
+## Agradecimientos y Tecnologías Utilizadas
+*   **Hydra:** Por la increíble tecnología de gestión y perfiles.
+*   **RDNA 1 (DNRA 1):** Arquitectura base para el desarrollo.
+*   **Mesh Shaders:** Emulación de Mesh Shaders para RDNA1.
+*   **DirectX 12:** Motor gráfico utilizado para la compatibilidad.
+*   **GTA VI DRNA 1:** Perfil y configuración específica incluida.
+
+## Características de la Configuración
+
+```bat
+echo VICTORY - AMD RX 5600M (BETA)
+echo ==========================================
+echo Perfil: %HYDRA_PROFILE%
+echo Ejecutable: "%HYDRA_EXE%"
+echo Juego: "%HYDRA_GAME_EXE%"
+echo Juego 3D: 1920X1080 Salida maxima: %VICTORY_WINDOW_MAX% Pantalla sin bordes; F11 ventana
+echo Mesh Shaders: emulacion RDNA1
+echo Cola: senales asincronas=%VICTORY_LATE_WAIT_WRITES% limite de listas=%VICTORY_LATE_WAIT_LISTS%
+echo ==========================================
